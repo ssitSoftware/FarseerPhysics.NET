@@ -1,9 +1,9 @@
 using System.IO;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Common;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Common;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Content
+namespace FarseerPhysics.Content
 {
     /// <summary>
     /// Reads a <see cref="BodyContainer"/> from the binary layout used by the Farseer content pipeline.

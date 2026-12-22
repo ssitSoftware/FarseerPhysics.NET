@@ -1,9 +1,9 @@
 using System;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Collision;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Controllers.Buoyancy
+namespace FarseerPhysics.Controllers.Buoyancy
 {
     /// <summary>
     /// The WaveContainer simulates wave motion. It's driven by a mathematical algorithm (not physics) which dynamically 

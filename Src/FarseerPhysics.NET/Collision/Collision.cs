@@ -25,10 +25,10 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
 using System.Runtime.InteropServices;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Collision
+namespace FarseerPhysics.Collision
 {
     internal enum ContactFeatureType : byte
     {

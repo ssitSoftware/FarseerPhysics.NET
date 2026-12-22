@@ -1,12 +1,12 @@
 using System;
 using System.Collections.Generic;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Common;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Collision;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Common;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Controllers.Buoyancy
+namespace FarseerPhysics.Controllers.Buoyancy
 {
     /// <summary>
     /// FluidDragController applies fluid physics to the bodies within it.  Things like fluid drag and fluid density

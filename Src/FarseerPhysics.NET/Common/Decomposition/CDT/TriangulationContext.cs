@@ -31,9 +31,9 @@
 
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Delaunay;
+using FarseerPhysics.Common.Decomposition.CDT.Delaunay;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT
+namespace FarseerPhysics.Common.Decomposition.CDT
 {
     internal abstract class TriangulationContext
     {

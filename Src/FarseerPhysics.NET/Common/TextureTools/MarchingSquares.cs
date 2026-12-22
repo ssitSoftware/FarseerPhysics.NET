@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision;
+using FarseerPhysics.Collision;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.TextureTools
+namespace FarseerPhysics.Common.TextureTools
 {
     // Ported by Matthew Bettcher - Feb 2011
 

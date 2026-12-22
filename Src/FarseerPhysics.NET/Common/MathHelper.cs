@@ -2,7 +2,7 @@
 
 /*
 MIT License
-Copyright © 2006 The Mono.Xna Team
+Copyright ï¿½ 2006 The Mono.Xna Team
 
 All rights reserved.
 
@@ -29,7 +29,7 @@ SOFTWARE.
 
 using System;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common
+namespace FarseerPhysics.Common
 {
     public static class MathHelper
     {

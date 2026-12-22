@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-using Ssit.CrossX2.FarseerPhysics.Common.ConvexHull;
+using FarseerPhysics.Common.ConvexHull;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition
+namespace FarseerPhysics.Common.Decomposition
 {
     public enum TriangulationAlgorithm
     {

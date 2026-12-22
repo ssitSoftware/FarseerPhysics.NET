@@ -7,7 +7,7 @@ using System;
 using System.Diagnostics;
 using System.Numerics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Dynamics.Joints
+namespace FarseerPhysics.Dynamics.Joints
 {
     /// <summary>
     /// Maintains a fixed angle between two bodies

@@ -22,9 +22,9 @@
 
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Dynamics.Joints
+namespace FarseerPhysics.Dynamics.Joints
 {
     // Gear Joint:
     // C0 = (coordinate1 + ratio * coordinate2)_initial

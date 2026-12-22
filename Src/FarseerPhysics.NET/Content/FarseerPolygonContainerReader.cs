@@ -1,7 +1,7 @@
 using System.IO;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Content
+namespace FarseerPhysics.Content
 {
     /// <summary>
     /// Reads a <see cref="PolygonContainer"/> from the binary layout used by the Farseer content pipeline.

@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.Seidel
+namespace FarseerPhysics.Common.Decomposition.Seidel
 {
     // Node for a Directed Acyclic graph (DAG)
     internal abstract class Node

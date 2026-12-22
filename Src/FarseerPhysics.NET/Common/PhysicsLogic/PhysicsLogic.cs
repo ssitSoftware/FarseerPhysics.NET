@@ -1,7 +1,7 @@
 using System;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.PhysicsLogic
+namespace FarseerPhysics.Common.PhysicsLogic
 {
     [Flags]
     public enum PhysicsLogicType

@@ -6,11 +6,11 @@ using System.Numerics;
 using System.Text;
 using System.Xml;
 using System.Xml.Serialization;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
-using Ssit.CrossX2.FarseerPhysics.Dynamics.Joints;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Dynamics;
+using FarseerPhysics.Dynamics.Joints;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common
+namespace FarseerPhysics.Common
 {
     /// <summary>
     /// Serialize the world into an XML file

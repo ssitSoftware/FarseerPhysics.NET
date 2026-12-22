@@ -22,9 +22,9 @@
 
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Collision.Shapes
+namespace FarseerPhysics.Collision.Shapes
 {
     /// <summary>
     /// A chain shape is a free form sequence of line segments.

@@ -22,7 +22,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.PolygonManipulation
+namespace FarseerPhysics.Common.PolygonManipulation
 {
     /// <summary>
     /// Combines a list of triangles into a list of convex polygons.

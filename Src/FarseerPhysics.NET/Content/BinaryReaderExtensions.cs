@@ -1,7 +1,7 @@
 using System.IO;
 using System.Numerics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Content
+namespace FarseerPhysics.Content
 {
     internal static class BinaryReaderExtensions
     {

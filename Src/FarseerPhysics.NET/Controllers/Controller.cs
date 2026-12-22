@@ -1,8 +1,8 @@
 ﻿using System;
-using Ssit.CrossX2.FarseerPhysics.Common.PhysicsLogic;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Common.PhysicsLogic;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Controllers
+namespace FarseerPhysics.Controllers
 {
     [Flags]
     public enum ControllerType

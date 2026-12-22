@@ -8,9 +8,9 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
 using System.Text;
-using Ssit.CrossX2.FarseerPhysics.Collision;
+using FarseerPhysics.Collision;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common
+namespace FarseerPhysics.Common
 {
     public enum PolygonError
     {

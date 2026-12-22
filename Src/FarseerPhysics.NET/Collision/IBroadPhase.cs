@@ -1,8 +1,8 @@
 ﻿using System;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Collision
+namespace FarseerPhysics.Collision
 {
     public interface IBroadPhase
     {

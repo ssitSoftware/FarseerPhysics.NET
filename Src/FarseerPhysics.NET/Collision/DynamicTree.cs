@@ -24,9 +24,9 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Collision
+namespace FarseerPhysics.Collision
 {
     /// <summary>
     /// A node in the dynamic tree. The client does not interact with this directly.

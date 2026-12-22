@@ -32,7 +32,7 @@ SOFTWARE.
 
 using System;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common
+namespace FarseerPhysics.Common
 {
     public class CurveKey : IEquatable<CurveKey>, IComparable<CurveKey>
     {

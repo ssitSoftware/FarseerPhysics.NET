@@ -6,12 +6,12 @@
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Delaunay;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Delaunay.Sweep;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Polygon;
+using FarseerPhysics.Common.Decomposition.CDT;
+using FarseerPhysics.Common.Decomposition.CDT.Delaunay;
+using FarseerPhysics.Common.Decomposition.CDT.Delaunay.Sweep;
+using FarseerPhysics.Common.Decomposition.CDT.Polygon;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition
+namespace FarseerPhysics.Common.Decomposition
 {
     /// <summary>
     /// 2D constrained Delaunay triangulation algorithm.

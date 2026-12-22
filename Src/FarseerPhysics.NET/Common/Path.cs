@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Numerics;
 using System.Text;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common
+namespace FarseerPhysics.Common
 {
     //Contributed by Matthew Bettcher
 

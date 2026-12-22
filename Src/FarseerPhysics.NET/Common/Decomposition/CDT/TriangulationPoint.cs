@@ -30,9 +30,9 @@
  */
 
 using System.Collections.Generic;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Delaunay.Sweep;
+using FarseerPhysics.Common.Decomposition.CDT.Delaunay.Sweep;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT
+namespace FarseerPhysics.Common.Decomposition.CDT
 {
     internal class TriangulationPoint
     {

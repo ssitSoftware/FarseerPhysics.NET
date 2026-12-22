@@ -30,9 +30,9 @@
  */
 
 using System.Collections.Generic;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Delaunay;
+using FarseerPhysics.Common.Decomposition.CDT.Delaunay;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Sets
+namespace FarseerPhysics.Common.Decomposition.CDT.Sets
 {
     internal class PointSet : Triangulatable
     {

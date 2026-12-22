@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.Seidel
+namespace FarseerPhysics.Common.Decomposition.Seidel
 {
     internal class Triangulator
     {

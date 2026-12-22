@@ -31,7 +31,7 @@
 
 using System.Collections.Generic;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Sets
+namespace FarseerPhysics.Common.Decomposition.CDT.Sets
 {
     /*
      * Extends the PointSet by adding some Constraints on how it will be triangulated<br>

@@ -1,8 +1,8 @@
 ﻿using System;
 using System.Collections.Generic;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Controllers
+namespace FarseerPhysics.Controllers
 {
     /// <summary>
     /// Put a limit on the linear (translation - the movespeed) and angular (rotation) velocity

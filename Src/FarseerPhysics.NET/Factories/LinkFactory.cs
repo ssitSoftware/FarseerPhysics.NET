@@ -1,12 +1,12 @@
 ﻿using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Common;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
-using Path = Ssit.CrossX2.FarseerPhysics.Common.Path;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Common;
+using FarseerPhysics.Dynamics;
+using Path = FarseerPhysics.Common.Path;
 
-namespace Ssit.CrossX2.FarseerPhysics.Factories
+namespace FarseerPhysics.Factories
 {
     public static class LinkFactory
     {

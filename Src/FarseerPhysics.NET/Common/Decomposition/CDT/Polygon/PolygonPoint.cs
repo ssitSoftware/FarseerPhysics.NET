@@ -34,7 +34,7 @@
 // Future possibilities
 //   Documentation!
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Polygon
+namespace FarseerPhysics.Common.Decomposition.CDT.Polygon
 {
     internal class PolygonPoint : TriangulationPoint
     {

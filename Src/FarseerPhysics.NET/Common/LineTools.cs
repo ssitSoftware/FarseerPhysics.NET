@@ -1,8 +1,8 @@
 ﻿using System;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision;
+using FarseerPhysics.Collision;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common
+namespace FarseerPhysics.Common
 {
     /// <summary>
     /// Collection of helper methods for misc collisions.

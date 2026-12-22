@@ -1,12 +1,12 @@
 ﻿using System.Collections.Generic;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition;
-using Ssit.CrossX2.FarseerPhysics.Common.PolygonManipulation;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
-using Ssit.CrossX2.FarseerPhysics.Factories;
+using FarseerPhysics.Collision;
+using FarseerPhysics.Common.Decomposition;
+using FarseerPhysics.Common.PolygonManipulation;
+using FarseerPhysics.Dynamics;
+using FarseerPhysics.Factories;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.TextureTools
+namespace FarseerPhysics.Common.TextureTools
 {
     /// <summary>
     /// Simple class to maintain a terrain. It can keep track

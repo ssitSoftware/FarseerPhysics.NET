@@ -41,10 +41,10 @@
 using System;
 using System.Collections.Generic;
 using System.Diagnostics;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Delaunay.Sweep;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Util;
+using FarseerPhysics.Common.Decomposition.CDT.Delaunay.Sweep;
+using FarseerPhysics.Common.Decomposition.CDT.Util;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Delaunay
+namespace FarseerPhysics.Common.Decomposition.CDT.Delaunay
 {
     internal class DelaunayTriangle
     {

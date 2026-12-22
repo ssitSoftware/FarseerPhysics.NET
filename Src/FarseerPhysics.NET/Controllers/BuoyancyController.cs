@@ -1,10 +1,10 @@
 using System.Collections.Generic;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Collision;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Controllers
+namespace FarseerPhysics.Controllers
 {
     public sealed class BuoyancyController : Controller
     {

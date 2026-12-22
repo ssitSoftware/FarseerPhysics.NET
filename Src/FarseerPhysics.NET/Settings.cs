@@ -21,9 +21,9 @@
 */
 
 using System;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics
+namespace FarseerPhysics
 {
     public static class Settings
     {

@@ -6,10 +6,10 @@
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.Seidel;
-using Point = Ssit.CrossX2.FarseerPhysics.Common.Decomposition.Seidel.Point;
+using FarseerPhysics.Common.Decomposition.Seidel;
+using Point = FarseerPhysics.Common.Decomposition.Seidel.Point;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition
+namespace FarseerPhysics.Common.Decomposition
 {
     /// <summary>
     /// Convex decomposition algorithm created by Raimund Seidel

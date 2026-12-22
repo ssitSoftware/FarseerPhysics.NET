@@ -22,10 +22,10 @@
 //#define USE_ACTIVE_CONTACT_SET
 
 using System.Collections.Generic;
-using Ssit.CrossX2.FarseerPhysics.Collision;
-using Ssit.CrossX2.FarseerPhysics.Dynamics.Contacts;
+using FarseerPhysics.Collision;
+using FarseerPhysics.Dynamics.Contacts;
 
-namespace Ssit.CrossX2.FarseerPhysics.Dynamics
+namespace FarseerPhysics.Dynamics
 {
     public class ContactManager
     {

@@ -21,9 +21,9 @@
 */
 
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Collision.Shapes
+namespace FarseerPhysics.Collision.Shapes
 {
     /// <summary>
     /// A line segment (edge) shape. These can be connected in chains or loops

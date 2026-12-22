@@ -1,8 +1,8 @@
 ﻿using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
-using Ssit.CrossX2.FarseerPhysics.Dynamics.Joints;
+using FarseerPhysics.Dynamics;
+using FarseerPhysics.Dynamics.Joints;
 
-namespace Ssit.CrossX2.FarseerPhysics.Factories
+namespace FarseerPhysics.Factories
 {
     /// <summary>
     /// An easy to use factory for using joints.

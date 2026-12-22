@@ -1,7 +1,7 @@
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision;
+using FarseerPhysics.Collision;
 
-namespace Ssit.CrossX2.FarseerPhysics.Controllers.Buoyancy
+namespace FarseerPhysics.Controllers.Buoyancy
 {
     /// <summary>
     /// Describes an area filled with fluid. Used by <see cref="FluidDragController"/>.

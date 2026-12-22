@@ -1,8 +1,8 @@
 ﻿using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Common;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Controllers
+namespace FarseerPhysics.Controllers
 {
     /// <summary>
     /// Reference implementation for forces based on AbstractForceController

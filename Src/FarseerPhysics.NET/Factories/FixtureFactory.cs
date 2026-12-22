@@ -1,12 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Common;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Common;
+using FarseerPhysics.Common.Decomposition;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Factories
+namespace FarseerPhysics.Factories
 {
     /// <summary>
     /// An easy to use factory for creating bodies

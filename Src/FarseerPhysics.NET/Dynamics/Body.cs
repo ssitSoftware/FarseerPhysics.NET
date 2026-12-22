@@ -25,15 +25,15 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Common;
-using Ssit.CrossX2.FarseerPhysics.Common.PhysicsLogic;
-using Ssit.CrossX2.FarseerPhysics.Controllers;
-using Ssit.CrossX2.FarseerPhysics.Dynamics.Contacts;
-using Ssit.CrossX2.FarseerPhysics.Dynamics.Joints;
+using FarseerPhysics.Collision;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Common;
+using FarseerPhysics.Common.PhysicsLogic;
+using FarseerPhysics.Controllers;
+using FarseerPhysics.Dynamics.Contacts;
+using FarseerPhysics.Dynamics.Joints;
 
-namespace Ssit.CrossX2.FarseerPhysics.Dynamics
+namespace FarseerPhysics.Dynamics
 {
     /// <summary>
     /// The body type.

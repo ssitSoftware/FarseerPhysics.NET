@@ -22,9 +22,9 @@
 
 using System;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Dynamics.Joints
+namespace FarseerPhysics.Dynamics.Joints
 {
     // Point-to-point constraint
     // C = p2 - p1

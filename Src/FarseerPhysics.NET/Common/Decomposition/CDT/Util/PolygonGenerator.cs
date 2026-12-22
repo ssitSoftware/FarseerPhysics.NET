@@ -30,9 +30,9 @@
  */
 
 using System;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Polygon;
+using FarseerPhysics.Common.Decomposition.CDT.Polygon;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Util
+namespace FarseerPhysics.Common.Decomposition.CDT.Util
 {
     internal class PolygonGenerator
     {

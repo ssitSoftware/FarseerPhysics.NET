@@ -1,6 +1,6 @@
 ﻿using System.Collections.Generic;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.Seidel
+namespace FarseerPhysics.Common.Decomposition.Seidel
 {
     // Directed Acyclic graph (DAG)
     // See "Computational Geometry", 3rd edition, by Mark de Berg et al, Chapter 6.2

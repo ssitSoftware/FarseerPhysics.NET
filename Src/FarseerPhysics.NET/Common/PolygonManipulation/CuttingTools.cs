@@ -1,11 +1,11 @@
 ﻿using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
-using Ssit.CrossX2.FarseerPhysics.Factories;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Dynamics;
+using FarseerPhysics.Factories;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.PolygonManipulation
+namespace FarseerPhysics.Common.PolygonManipulation
 {
     public static class CuttingTools
     {

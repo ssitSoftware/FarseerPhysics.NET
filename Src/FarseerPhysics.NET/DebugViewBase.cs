@@ -5,10 +5,10 @@
 
 using System;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Common;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics
+namespace FarseerPhysics
 {
     [Flags]
     public enum DebugViewFlags

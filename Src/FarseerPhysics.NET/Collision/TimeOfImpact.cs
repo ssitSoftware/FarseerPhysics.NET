@@ -23,9 +23,9 @@
 using System;
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Collision
+namespace FarseerPhysics.Collision
 {
     /// <summary>
     /// Input parameters for CalculateTimeOfImpact

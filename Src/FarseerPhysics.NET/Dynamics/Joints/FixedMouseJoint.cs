@@ -22,9 +22,9 @@
 
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Dynamics.Joints
+namespace FarseerPhysics.Dynamics.Joints
 {
     // p = attached point, m = mouse point
     // C = p - m

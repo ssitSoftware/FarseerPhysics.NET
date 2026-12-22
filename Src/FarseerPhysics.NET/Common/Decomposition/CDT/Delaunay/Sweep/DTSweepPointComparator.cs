@@ -31,7 +31,7 @@
 
 using System.Collections.Generic;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Delaunay.Sweep
+namespace FarseerPhysics.Common.Decomposition.CDT.Delaunay.Sweep
 {
     internal class DTSweepPointComparator : IComparer<TriangulationPoint>
     {

@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.PolygonManipulation
+namespace FarseerPhysics.Common.PolygonManipulation
 {
   internal enum PolyClipType
   {

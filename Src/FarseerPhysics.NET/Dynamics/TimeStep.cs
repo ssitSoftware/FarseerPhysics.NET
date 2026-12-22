@@ -20,7 +20,7 @@
 
 using System.Numerics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Dynamics
+namespace FarseerPhysics.Dynamics
 {
     /// <summary>
     /// This is an internal structure.

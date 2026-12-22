@@ -1,12 +1,12 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Common;
-using Ssit.CrossX2.FarseerPhysics.Dynamics.Contacts;
-using Ssit.CrossX2.FarseerPhysics.Factories;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Common;
+using FarseerPhysics.Dynamics.Contacts;
+using FarseerPhysics.Factories;
 
-namespace Ssit.CrossX2.FarseerPhysics.Dynamics
+namespace FarseerPhysics.Dynamics
 {
     /// <summary>
     /// A type of body that supports multiple fixtures that can break apart.

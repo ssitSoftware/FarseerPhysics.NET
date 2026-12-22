@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using Ssit.CrossX2.FarseerPhysics.Common;
-using Ssit.CrossX2.FarseerPhysics.Common.Decomposition;
+using FarseerPhysics.Common;
+using FarseerPhysics.Common.Decomposition;
 
-namespace Ssit.CrossX2.FarseerPhysics.Content
+namespace FarseerPhysics.Content
 {
     public struct Polygon
     {

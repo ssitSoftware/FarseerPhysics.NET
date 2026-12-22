@@ -23,11 +23,11 @@
 using System;
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Collision;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Common;
+using FarseerPhysics.Collision;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Common;
 
-namespace Ssit.CrossX2.FarseerPhysics.Dynamics.Contacts
+namespace FarseerPhysics.Dynamics.Contacts
 {
     public sealed class ContactPositionConstraint
     {

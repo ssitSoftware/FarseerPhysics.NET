@@ -1,8 +1,8 @@
 ﻿using System.Collections.Generic;
-using Ssit.CrossX2.FarseerPhysics.Collision.Shapes;
-using Ssit.CrossX2.FarseerPhysics.Dynamics;
+using FarseerPhysics.Collision.Shapes;
+using FarseerPhysics.Dynamics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Content
+namespace FarseerPhysics.Content
 {
     public class FixtureTemplate
     {

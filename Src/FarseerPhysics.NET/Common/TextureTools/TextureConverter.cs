@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Numerics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.TextureTools
+namespace FarseerPhysics.Common.TextureTools
 {
     // User contribution from Sickbattery aka David Reschke.
 

@@ -6,7 +6,7 @@
 
 using System.Numerics;
 
-namespace Ssit.CrossX2.FarseerPhysics
+namespace FarseerPhysics
 {
     /// <summary>
     /// Convert units between display and simulation units.

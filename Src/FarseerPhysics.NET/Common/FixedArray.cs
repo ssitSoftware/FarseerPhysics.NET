@@ -22,7 +22,7 @@
 
 using System;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common
+namespace FarseerPhysics.Common
 {
     public struct FixedArray2<T>
     {

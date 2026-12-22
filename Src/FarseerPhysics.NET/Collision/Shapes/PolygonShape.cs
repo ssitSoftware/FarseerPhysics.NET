@@ -22,10 +22,10 @@
 
 using System.Diagnostics;
 using System.Numerics;
-using Ssit.CrossX2.FarseerPhysics.Common;
-using Ssit.CrossX2.FarseerPhysics.Common.ConvexHull;
+using FarseerPhysics.Common;
+using FarseerPhysics.Common.ConvexHull;
 
-namespace Ssit.CrossX2.FarseerPhysics.Collision.Shapes
+namespace FarseerPhysics.Collision.Shapes
 {
     /// <summary>
     /// Represents a simple non-selfintersecting convex polygon.

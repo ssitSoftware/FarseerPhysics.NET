@@ -37,7 +37,7 @@
 
 using System.Collections.Generic;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.Decomposition.CDT.Polygon
+namespace FarseerPhysics.Common.Decomposition.CDT.Polygon
 {
     internal class PolygonSet
     {

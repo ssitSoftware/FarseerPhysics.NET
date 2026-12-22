@@ -1,6 +1,6 @@
 ﻿using System.Numerics;
 
-namespace Ssit.CrossX2.FarseerPhysics.Common.ConvexHull
+namespace FarseerPhysics.Common.ConvexHull
 {
     /// <summary>
     /// Creates a convex hull.
